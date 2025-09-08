@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+body{
+  background-color: #0f0d0b;
+}
+.main {
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)), url('../Photo/bgmain.jpg');
+  background-repeat: no-repeat;
+  background-size: cover; /* Assure que l'image de fond couvre toute la zone */
+  /* background-attachment: fixed; */
+  height: 100vh;
+}
+.logo{
+    height: 120px;
+}
+.menu-item {
+  display: flex;
+  align-items: center;
+}
+
+.day-menu{
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(10, 11, 15, 0.6)),
+                    url('../Photo/menu.jpg');
+  background-position: center;
+  background-size: cover; /* Assure que l'image de fond couvre toute la zone */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: auto;
+}
+.menu-item hr {
+  flex-grow: 1;
+  height: 0.15 rem;
+  background-color: white;
+  margin: 0 10px;
+  border: none;
+}
+
+
+.pt-title {
+  text-align: center;
+  line-height: 1;
+  color: white;
+  font-style: normal;
+}
+.navbar-menu{
+  font-size: 16px;
+}
+.colororange{
+  color: #dc5803;
+
+}
+.colororangebtn{
+  background-color: #dc5803;
+  border-color: #dc5803;
+  color: white;
+}
+.btn-menu{
+  border-bottom: solid 1px #dc5803;
+  font-size: 14px;
+}
+.online-reservation{
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(10, 11, 15, 0.6)),
+                    url('../Photo/online_reservation.jpg');
+  background-size: cover; /* Assure que l'image de fond couvre toute la zone */
+  background-repeat: no-repeat;
+  height: 55vh;
+  margin-top: 3vh;
+  background-position: center;
+}
+.op{
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(10, 11, 15, 0.6))
+}
